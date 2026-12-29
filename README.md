@@ -21,6 +21,4 @@ To retrain: `python train.py`
 3. Under Advanced settings, choose Python 3.12.
 4. Open the public link on your phone and make a prediction.
 
-## Links
-- Live app: (add after deploying)
-- Screenshot: (add your prediction screenshot)
+
